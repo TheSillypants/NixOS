@@ -104,6 +104,7 @@
 
   # Set your time zone.
   time.timeZone = "America/New_York";
+  time.hardwareClockInLocalTime = true;
 
   security.sudo-rs.enable = true;
 
