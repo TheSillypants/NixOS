@@ -34,5 +34,6 @@
     pkgs.haruna
     pkgs.xournalpp
     pkgs.signal-desktop
+    pkgs.steghide
   ];
 }
