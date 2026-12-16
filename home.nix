@@ -129,6 +129,7 @@
     pkgs.kdePackages.kamoso
     pkgs.kdePackages.filelight
     pkgs.rsgain
+    pkgs.steghide
   ];
 }
 
