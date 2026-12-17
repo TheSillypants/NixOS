@@ -130,6 +130,7 @@
     pkgs.kdePackages.filelight
     pkgs.rsgain
     pkgs.steghide
+    pkgs.android-tools
   ];
 }
 
